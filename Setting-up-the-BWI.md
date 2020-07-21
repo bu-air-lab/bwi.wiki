@@ -6,12 +6,12 @@ In order to install the BWI codebase these are the requirements:
 + Indigo
 ## Ubuntu Linux (can dual boot for Windows)
 + Kinetic only supports (http://wiki.ros.org/kinetic/Installation/Ubuntu)
-        + Wily (Ubuntu 15.10)
-        + Xenial (Ubuntu 16.04)
-        + Jessie (Debian 8)
+  + Wily (Ubuntu 15.10)
+  + Xenial (Ubuntu 16.04)
+  + Jessie (Debian 8)
 + Indigo only supports (http://wiki.ros.org/indigo/Installation/Ubuntu)
-        + Saucy (13.10)
-        + Trusty (14.04)
+  + Saucy (13.10)
+  + Trusty (14.04)
 
 ## Recommended:
 ROS = kinetic  
