@@ -8,9 +8,9 @@ The robot is also able to move around objects and we can see this by adding obje
 
 ## Teleoperation
 This allows you to manually operate the robot and move it to the location that you want. To activate it first open up a new terminal and run the command to connect the source to right location:  
-    `source ~/catkin_ws/devel/setup.bash`  
+  `source ~/catkin_ws/devel/setup.bash`  
 After that then run the command:  
-    `rosrun segbot_bringup teleop_twist_keyboard`  
+  `rosrun segbot_bringup teleop_twist_keyboard`  
 Once you run this command, you should get commands to move around and control the robot.
 
 ## Changing locations
