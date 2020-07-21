@@ -7,10 +7,10 @@ To use autonomous control, first click on the RViz window. From here you click t
 The robot is also able to move around objects and we can see this by adding objects to the map. To do this go to the Gazebo window and look at the top of the tool bar where the objects are. As you can see there are only three objects that can be added, a cube, a sphere, or a cylinder. Although there are only three shapes you can add, you can also create models of other objects using those shapes and then add those models to the map. After adding the shape to the map you can move the robot again and see that it will navigate around the newly added shape.
 
 ## Teleoperation
-This allows you to manually operate the robot and move it to the location that you want. To activate it first open up a new terminal and run the command to connect the source to right location:
-	`source ~/catkin_ws/devel/setup.bash`
-After that then run the command:
-	`rosrun segbot_bringup teleop_twist_keyboard`
+This allows you to manually operate the robot and move it to the location that you want. To activate it first open up a new terminal and run the command to connect the source to right location:  
+	`source ~/catkin_ws/devel/setup.bash`  
+After that then run the command:  
+	`rosrun segbot_bringup teleop_twist_keyboard`  
 Once you run this command, you should get commands to move around and control the robot.
 
 ## Changing locations
