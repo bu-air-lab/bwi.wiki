@@ -14,13 +14,13 @@ In order to install the BWI codebase these are the requirements:
           * Trusty (14.04)
 
 ## Recommended:
-ROS = kinetic
+ROS = kinetic  
 Ubuntu = Xenial (Ubuntu 16.04)
 
-How to dual boot Ubuntu on Windows 10:
+### How to dual boot Ubuntu on Windows 10:
 Follow this website: https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/
 
 To install the codebase for BWI follow the instructions in https://github.com/utexas-bwi/bwi
 
-Recommended:
+### Recommended:
 Look through ROS tutorials: http://wiki.ros.org/ROS/Tutorials
