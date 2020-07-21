@@ -2,8 +2,8 @@ In order to install the BWI codebase these are the requirements:
 
 # Requirements
 ## ROS (Robot Operating System)
-     + Kinetic
-     + Indigo
+     ..+ Kinetic
+     ..+ Indigo
 ## Ubuntu Linux (can dual boot for Windows)
      + Kinetic only supports (http://wiki.ros.org/kinetic/Installation/Ubuntu)
           + Wily (Ubuntu 15.10)
