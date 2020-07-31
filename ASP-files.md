@@ -21,11 +21,11 @@ Then that the answer set changes to {Ø}, {bird(1), bird(2)}, and {bird(2)}. The
 
 Now with all information lets give another example. Say we are given this information about the zoo:
 
-number of each animal
-tiger 2
-monkey 13
-elephant 3
-giraffe 5
+number of each animal  
+tiger 2  
+monkey 13  
+elephant 3 
+giraffe 5  
 
 We can then represent the information like:
 
@@ -46,7 +46,7 @@ p. p(a). p(a,b).
 
 Then the stable model would be all of them since they are all facts. However, if we add:
 
-p. p(a). p(a,b).
+p. p(a). p(a,b).  
 #show p/0. #show p/2.
 
 Then the stable model becomes:
@@ -79,12 +79,12 @@ However you can also just use the *.lp to include all .lp files.
 ## Aggregate
 Like the directives, aggregates also use the pound sign to signal that it is an aggregate and are used as functions for sets.
 
-#count calculates the number of elements of the set.
-#sum calculates the sum of a set of integers.
-#max calculates the max element of the set.
-#min calculates the min element of the set.
-#inf the minimal element (infimum).
-#sup the maximal element (supremum).
+#count calculates the number of elements of the set.  
+#sum calculates the sum of a set of integers.  
+#max calculates the max element of the set.  
+#min calculates the min element of the set.  
+#inf the minimal element (infimum).  
+#sup the maximal element (supremum).  
 
 To optimize the stable model, you can use the directives #maximize and #minimize which are used to improve the stable model after an aggregate is used. Additionally when these directives are used an optimization number will appear in each solution which will tell the total weight of the item used to measure the quality.
  
@@ -94,12 +94,12 @@ If you want to add comments to explain different parts of the code then you can 
 ## Arithmetic
 There are various symbols used to do arithmetic.
 
-+ addition
-* multiplication
-** exponentiation
-/ integer division
-\ remainder
-|| absolute value
++ addition  
+* multiplication  
+** exponentiation  
+/ integer division  
+\ remainder  
+|| absolute value  
 .. intervals
 
 For the intervals, if you have the expression 0..3 then that is the set {0, 1, 2, 3}. In addition to intervals there is also pooling. To explain pooling lets say we have 4 facts:
@@ -121,15 +121,15 @@ $ clingo test.lp 0
 
 This line would give
 
-Answer: 1
-
-Answer: 2
-q(b)
-Answer: 3
-p(a)
-Answer: 4
-p(a) q(b)
-SATISFIABLE
+Answer: 1  
+  
+Answer: 2  
+q(b)  
+Answer: 3  
+p(a)  
+Answer: 4  
+p(a) q(b)  
+SATISFIABLE  
 
 Additionally you can add bounds to the braces to limit the elements of the stable model. For example, if we take our previous example and add:
 
@@ -137,13 +137,13 @@ Additionally you can add bounds to the braces to limit the elements of the stabl
 
 This would limit the stable models to ones with 1 or 2 elements so the first solution is not valid since it has 0 elements. As such we get the following solutions:
 
-Answer: 1
-q(b)
-Answer: 2
-p(a)
-Answer: 3
-p(a) q(b)
-SATISFIABLE
+Answer: 1  
+q(b)  
+Answer: 2  
+p(a)  
+Answer: 3  
+p(a) q(b)  
+SATISFIABLE  
 
 If the two number are the same then it can also be written as:
 
@@ -152,23 +152,23 @@ If the two number are the same then it can also be written as:
 ## Anonymous variables
 An anonymous variable is a variable that is used when the choice of the variable is irrelevant and it is represented by an underscore. For example if you have the program:
 
-{p(1..2)}.
+{p(1..2)}.  
 :- not p(_).
 
 This would create three stable models:
 
-Answer: 1
-p(2)
-Answer: 2
-p(1)
-Answer: 3
-p(1) p(2)
-SATISFIABLE
+Answer: 1  
+p(2)  
+Answer: 2  
+p(1)  
+Answer: 3  
+p(1) p(2)  
+SATISFIABLE  
 
 To explain this, we have to understand that Clingo “projects out” the anonymous variables using auxiliary predicates. For example with the previous program it would be projected out as:
 
-{p(1..2)}.
-aux :- p(Var).
-:- not aux.
+{p(1..2)}.  
+aux :- p(Var).  
+:- not aux.  
 
 So with this it would eliminate the solution that is empty. Additionally if the underscore is replaced with Var then the program would be unsafe. An unsafe program is one that contains a stable model that is possibly infinite.
