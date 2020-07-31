@@ -96,8 +96,8 @@ If you want to add comments to explain different parts of the code then you can 
 ## Arithmetic
 There are various symbols used to do arithmetic.
 
-+ addition  
-* multiplication  
+\+ addition  
+\* multiplication  
 ** exponentiation  
 / integer division  
 \ remainder  
