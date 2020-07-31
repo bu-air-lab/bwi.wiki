@@ -122,8 +122,8 @@ This rule creates four stable models {, p(a), q(b), p(a) q(b)} and the amount of
 `$ clingo test.lp 0`
 
 This line would give
-<pre><code>
-Answer: 1  
+
+<pre><code>Answer: 1  
   
 Answer: 2  
 q(b)  
@@ -138,8 +138,8 @@ Additionally you can add bounds to the braces to limit the elements of the stabl
 `1 {p(a), q(b)} 2.`
 
 This would limit the stable models to ones with 1 or 2 elements so the first solution is not valid since it has 0 elements. As such we get the following solutions:
-<pre><code>
-Answer: 1  
+
+<pre><code>Answer: 1  
 q(b)  
 Answer: 2  
 p(a)  
@@ -158,8 +158,8 @@ An anonymous variable is a variable that is used when the choice of the variable
 :- not p(_).</code></pre>
 
 This would create three stable models:
-<pre><code>
-Answer: 1  
+
+<pre><code>Answer: 1  
 p(2)  
 Answer: 2  
 p(1)  
